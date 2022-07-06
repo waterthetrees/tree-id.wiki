@@ -5,3 +5,5 @@ Increment the semantic version (patch, minor, or major).
 Publish to npm.
 
 `npm publish --access public`
+
+If you are not logged in, you will need to log in by using `npm adduser`.
